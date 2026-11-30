@@ -38,7 +38,7 @@ CREATE TABLE IF NOT EXISTS public.magic_towns
     description text[] COLLATE pg_catalog."default",
     year_designated integer[],
     founded_year integer[],
-    CONSTRAINT magic_towns_pkey PRIMARY KEY ("magicTown")
+    PRIMARY KEY (magic_town)
 );
 
 CREATE TABLE IF NOT EXISTS public."main attraction"
@@ -98,7 +98,7 @@ ALTER TABLE IF EXISTS public.dishes
 
 
 ALTER TABLE IF EXISTS public.magic_towns
-    ADD CONSTRAINT magic_towns_state_fkey FOREIGN KEY (state)
+    ADD FOREIGN KEY (state)
     REFERENCES public.states (state) MATCH SIMPLE
     ON UPDATE NO ACTION
     ON DELETE NO ACTION
