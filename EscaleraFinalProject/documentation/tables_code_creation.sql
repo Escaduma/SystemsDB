@@ -7,13 +7,13 @@ CREATE TABLE IF NOT EXISTS public.crafts
     craft_name character varying(150)[] COLLATE pg_catalog."default",
     material character varying(500)[] COLLATE pg_catalog."default",
     craft_description text[] COLLATE pg_catalog."default",
-    "magicTown" text[] COLLATE pg_catalog."default",
+    magic_town character varying(200)[] COLLATE pg_catalog."default",
     CONSTRAINT crafts_pkey PRIMARY KEY (craft_id)
 );
 
 CREATE TABLE IF NOT EXISTS public.dances
 (
-    dance_name text[] COLLATE pg_catalog."default" NOT NULL,
+    dance_name character varying(200)[] COLLATE pg_catalog."default" NOT NULL,
     dance_type character varying(50)[] COLLATE pg_catalog."default",
     typical_costume text[] COLLATE pg_catalog."default",
     description text[] COLLATE pg_catalog."default",
@@ -27,13 +27,13 @@ CREATE TABLE IF NOT EXISTS public.dishes
     dish_name character varying(100)[] COLLATE pg_catalog."default",
     main_ingredient character varying(50)[] COLLATE pg_catalog."default",
     dish_type character varying(50)[] COLLATE pg_catalog."default",
-    "magicTown" text[] COLLATE pg_catalog."default",
+    magic_town character varying(200)[] COLLATE pg_catalog."default",
     CONSTRAINT dishes_pkey PRIMARY KEY (dish_id)
 );
 
 CREATE TABLE IF NOT EXISTS public.magic_towns
 (
-    "magicTown" text[] COLLATE pg_catalog."default" NOT NULL,
+    magic_town character varying(200)[] COLLATE pg_catalog."default" NOT NULL,
     state character varying(100)[] COLLATE pg_catalog."default",
     description text[] COLLATE pg_catalog."default",
     year_designated integer[],
@@ -43,12 +43,12 @@ CREATE TABLE IF NOT EXISTS public.magic_towns
 
 CREATE TABLE IF NOT EXISTS public."main attraction"
 (
-    attraction text[] COLLATE pg_catalog."default" NOT NULL,
-    attraction_type character varying(100)[] COLLATE pg_catalog."default" NOT NULL,
-    attraction_description text[] COLLATE pg_catalog."default" NOT NULL,
+    attraction character varying(200)[] COLLATE pg_catalog."default" NOT NULL,
+    attraction_type character varying(100)[] COLLATE pg_catalog."default",
+    attraction_description text[] COLLATE pg_catalog."default",
     setting character varying(50)[] COLLATE pg_catalog."default",
-    "magicTown" text[] COLLATE pg_catalog."default",
-    CONSTRAINT "main attraction_pkey" PRIMARY KEY (attraction, attraction_type, attraction_description)
+    magic_town character varying(200)[] COLLATE pg_catalog."default",
+    PRIMARY KEY (attraction)
 );
 
 CREATE TABLE IF NOT EXISTS public.states
@@ -64,7 +64,7 @@ CREATE TABLE IF NOT EXISTS public.states
 
 CREATE TABLE IF NOT EXISTS public.traditions
 (
-    tra_name text[] COLLATE pg_catalog."default" NOT NULL,
+    tra_name character varying(200)[] COLLATE pg_catalog."default" NOT NULL,
     tra_type character varying(100)[] COLLATE pg_catalog."default",
     month character varying(50)[] COLLATE pg_catalog."default",
     description text[] COLLATE pg_catalog."default",
@@ -74,8 +74,8 @@ CREATE TABLE IF NOT EXISTS public.traditions
 );
 
 ALTER TABLE IF EXISTS public.crafts
-    ADD CONSTRAINT "crafts_magicTown_fkey" FOREIGN KEY ("magicTown")
-    REFERENCES public.magic_towns ("magicTown") MATCH SIMPLE
+    ADD FOREIGN KEY (magic_town)
+    REFERENCES public.magic_towns (magic_town) MATCH SIMPLE
     ON UPDATE NO ACTION
     ON DELETE NO ACTION
     NOT VALID;
@@ -90,8 +90,8 @@ ALTER TABLE IF EXISTS public.dances
 
 
 ALTER TABLE IF EXISTS public.dishes
-    ADD CONSTRAINT "dishes_magicTown_fkey" FOREIGN KEY ("magicTown")
-    REFERENCES public.magic_towns ("magicTown") MATCH SIMPLE
+    ADD FOREIGN KEY (magic_town)
+    REFERENCES public.magic_towns (magic_town) MATCH SIMPLE
     ON UPDATE NO ACTION
     ON DELETE NO ACTION
     NOT VALID;
@@ -106,8 +106,8 @@ ALTER TABLE IF EXISTS public.magic_towns
 
 
 ALTER TABLE IF EXISTS public."main attraction"
-    ADD CONSTRAINT "main attraction_magicTown_fkey" FOREIGN KEY ("magicTown")
-    REFERENCES public.magic_towns ("magicTown") MATCH SIMPLE
+    ADD FOREIGN KEY (magic_town)
+    REFERENCES public.magic_towns (magic_town) MATCH SIMPLE
     ON UPDATE NO ACTION
     ON DELETE NO ACTION
     NOT VALID;
