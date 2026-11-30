@@ -1,0 +1,17 @@
+﻿dish_id,dish_name,main_ingredients,dish_type,magicTown(FK)
+D01,Guava mole,guava,main course,Calvillo
+D02,Corundas,corn,main course,Patzcuaro
+D03,Liver and eggs,liver,main course,San Pablo Villa de Mitla
+D04,Tonari,beef,main course,Creel
+D05,Cheese soup,cheese,soup,Alamos
+D06,Pacholas,ground meat,main course,San Jose de Gracia
+D07,Motulenos eggs,eggs,main course,Motul
+D08,Tecate Bread,flour,bread,Tecate
+D09,Clay-oven gorditas,wheat flour,main course,Viesca
+D10,Whole butterflied grilled fish,fish,main course,Sayulita
+D11,Picadas,corn,appetizer,Coatepec
+D12,Baked gorditas,corn,dessert,Teul 
+D13,Vitualla,chickpea,main course,Dolores Hidalgo
+D14,Chipilin tamales,corn,main course,Palenque
+D15,Chalupas,corn,appetizer,Cholula
+D16,Birria,goat,main course,Tequila
