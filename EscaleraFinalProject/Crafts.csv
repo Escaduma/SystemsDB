@@ -1,0 +1,17 @@
+﻿craft_id(PK),craft_name,material,craft_description,magicTown(FK)
+C01,Deshilado,Cotton thread / Fabric,A traditional form of drawn-thread openwork embroidery,Calvillo
+C02,Lacquerware,"Wood, natural pigments, chia oil","Hand-carved wooden bowls, trays (bateas), and chests painted with natural oils and earth pigments, then intricately detailed and outlined in gold leaf",Patzcuaro
+C03,Grecas,Wool / Cotton,Textile patterns often incorporate the iconic geometric fretwork and stone mosaic motifs (grecas) that mirror the famous pre-Hispanic architecture of the San Pablo Villa de Mitla archaeological site,San Pablo Villa  de Mitla
+C04,Palm Baskets,Pine needles / Palm leaves,"Long-leaf pine needles, often featuring geometric patterns.",Creel
+C05,Carved Wood Furniture,"Regional wood (cedar, mesquite)","Hand-carved colonial-style wooden doors, furniture, and decorative figures.",Alamos
+C06,Drawn-thread Embroidery,Fabric / Thread,Intricate hand-embroidered textiles and traditional garments made by local artisans.,San Jose de Gracia
+C07,Heneque Crafts,Henequen fiber,"Hand-woven bags, hammocks, mats, and hats made from natural agave fibers.",Motul
+C08,Kumeyaay Basketry,Juncus / Willow reeds,Coiled baskets hand-woven by indigenous Kumeyaay artisans using desert plants.,Tecate
+C09,Feather Art,Bird feathers / Canvas,Delicate decorative artwork and landscapes crafted using natural bird feathers.,Viesca
+C10,Huichol Beadwork,Glass beads / Beeswax / Yarn,Colorful indigenous Huichol art featuring intricate beadwork and yarn paintings.,Sayulita
+C11,Coffee Wood Carvings,Coffee tree wood,"Hand-carved figures, masks, and decorative items made from reclaimed coffee wood.",Coatepec
+C12,Huichol Textiles & Ceramics,Clay / Glass beads / Wool,Traditional pottery and colorful beaded crafts rooted in regional indigenous culture.,Teul 
+C13,Talavera Pottery,Clay / Mineral glazes,"Hand-painted tin-glazed ceramic tiles, tableware, and decorative pottery.",Dolores Hidalgo
+C14,Maya Wood & Stone Carvings,Wood / Limestone / Jade,"Hand-carved replicas of ancient Mayan stelae, masks, and ceremonial figures.",Palenque
+C15,Polychrome Pottery,Clay / Natural pigments,"Hand-molded clay figures, Trees of Life, and colorful ceremonial ceramics.",Cholula
+C16,Clay Cantaros & Barrels,Clay / Oak wood,Traditional clay pitchers for serving drinks and miniature oak barrels for aging tequila.,Tequila
