@@ -1,50 +1,46 @@
-INSERT INTO public.magic_towns
-(magic_town, "state", description, year_designated, founded_year)
+INSERT INTO states("state", description, population, climate, total_mt, capital_city)
 VALUES
-('Calvillo', 'Aguascalientes', 'Known as the "Guava Capital of the World," this vibrant town is famous for turning the sweet fruit into everything from artisanal candies and pastries to guava-infused beer and mole.',
-2012,1771),
+('Aguascalientes', 'The name translates to "hot waters", it was founded on Octuber 22, 1575, and it contains the most famous annual spring fair called "Feria Nacional de San Marcos"',
+1425607, 'Semi-Arid', 4, 'Aguascalientes'),
 
-('Patzcuaro', 'Michoacan', 'One of the most iconic and culturally significant Magic Towns, celebrated for its beautifully preserved colonial architecture, deep-rooted indigenous traditions, and vibrant artisanal scene.
-', 2002, 1324),
+('Michoacan', 'The name comes forom the Nahuath language, meaning "place of those who possess the fish", it is home  of the Purepecha(tarascan) people
+', 4748846, 'Sub-humid tropical', 10, 'Morelia'),
 
-('San Pablo de Villa de Mitla', 'Oaxaca', 'A vibrant Zapotec town located just 44 km (27 miles) east of Oaxaca City, globally famous for housing the second-most important archaeological site in the state
-', 2015, 1528),
+('Oaxaca', 'The capital and largest city of the Mexican state of Oaxaca, known as the cultural and culinary heart of Mexico, it contains a blend of Spanish colonial architecture and living Zapotec and Mixtec heritage.
+', 4308543, 'Subtropical', 6, 'Oaxaca City'),
 
-('Creel', 'Chihuahua', 'A rustic alpine mountain town nestled high in the pine forests of Chihuahuas Sierra Madre.
-', 2007, 1907),
+('Chihuahua', 'The largest state in Mexico by area, its name come from the Nahuatl, it is a state of dramatic contrasts, where massive pine-forested canyons meet a vast, rugged desert.
+', 3741869, 'Semi-arid', 5, 'Chihuahua City'),
 
-('Alamos', 'Sonora', 'A picture-perfect colonial gem in southern Sonora, renowned for its stately 17th-century Spanish architecture and romantic, old-world vibe.
-', 2005,1608),
+('Sonora', 'Mexicos giant northwestern playground where the scorching desert literally crashes right into the ocean. As Mexicos second-largest state, its famous for producing world-class beef, massive copper reserves, and flour tortillas the size of car tires.
+', 3100000, 'Extreme-arid', 5, 'Hermosillo'),
 
-('San Jose de Gracia', 'Aguascalientes', 'Founded in the late 17th century by Chichimeca indigenous people, the town sits on the banks of the Plutarco Elías Calles Dam.
-', 2015, 1673),
+('Coahuila', 'Mexicos third-largest state, located in the northern region of the country and bordered by Texas (USA) to the north along the Rio Grande.
+', 3146771, 'Semi-arid', 8, 'Saltillo'),
 
-('Motul', 'Yucatan', 'Named after both the 11th-century Maya priest Zac Mutul and the progressive former Yucatán governor Felipe Carrillo Puerto
-', 2023, 1045),
+('Jalisco', 'The cultural heartland that gave birth to iconic symbols of Mexican identity like mariachi, tequila, charrería, and ranchera music. Its name comes from the Nahuatl words xali (sand) and ixco (surface), meaning "sandy surface"
+', 8348151, 'Subhumid', 12, 'Guadalajara'),
 
-('Tecate', 'Baja California Norte', 'Located directly on an international border, blending unhurried small-town charm, rich industrial and culinary traditions, and a dramatic mountain landscape
-', 2012, 1888),
+('Veracruz', 'A vibrant port city and state on the central Gulf Coast of Mexico. Founded by Spanish explorer Hernán Cortés on April 22, 1519, as La Villa Rica de la Vera Cruz, it is the oldest and largest seaport in Mexico
+', 8062579, 'Warm Subhumid', 8, 'Xalapa'),
 
-('Viesca', 'Coahuila', 'Established in 1731, it serves as a quiet desert oasis surrounded by arid plains and rich historical roots
-', 2012, 1731),
+('Zacatecas', 'A high-altitude, resource-rich state in north-central Mexico known for its historic silver wealth, Spanish colonial architecture, and deep roots in Mexican history
+', 1622138, 'Semi-arid', 7, 'Zacatecas City'),
 
-('Sayulita', 'Nayarit', 'A magical town with a beach, but a beach very popular with surfers. Here youll see sunsets with spirits floating on the waves as they bid farewell to the day and welcome the night
-', 2015, 1936),
+('Yucatan', 'A state in southeastern Mexico. It forms the heart of the northern Yucatán Peninsula, bordered by the Gulf of Mexico, Campeche, and Quintana Roo.
+', 2320898, 'Tropical savanna', 7, 'Merida'),
 
-('Coatepec', 'Veracruz', 'A historic mountain town in central Mexico renowned as the Coffee Capital of Mexico
-', 2006, 1702),
+('Guanajuato', 'A landlocked state in the Bajío region of central-north Mexico, known for its rich silver-mining history, colonial architecture, and pivotal role in Mexican independence.
+', 6166934, 'Semi-arid', 6, 'Guanajuato City'),
 
-('Teul', 'Zacatecas', 'It is a peaceful farming and livestock community rather than a mining town.
-', 2011, 1536),
+('Chiapas', 'Known for its deep indigenous roots, rugged geography, and complex history of resistance
+', 5543828, 'Warm tropical', 6, 'Tuxtla Gutierrez'),
 
-('Dolores Hidalgo', 'Guanajuato', 'A historic colonial town,  it is famously known as the "Cradle of Mexican Independence"
-', 2002, 1643),
+('Baja California Norte', 'Its rich past spans thousands of years of indigenous adaptation, Spanish exploration, mission colonization, and modern statehood
+', 3769020, 'Arid', 1, 'Mexicali'),
 
-('Palenque', 'Chiapas', 'The northern Mexican state of Chiapas, famous as the gateway to one of the worlds most significant Classic-period Maya archaeological sites
-', 2015, 1567),
+('Puebla', 'A central-eastern Mexican state with a deep history stretching from pre-Columbian civilizations to key milestones in Mexican independence and sovereignty
+', 6583278, 'Semi-moist', 12, 'Puebla City'),
 
-('Cholula', 'Puebla', 'Located just west of the city of Puebla in central Mexico, recognized for its deep pre-Hispanic heritage, colonial architecture, and stunning backdrop of the Popocatépetl volcano
-', 2012, 1535),
-
-('Tequila', 'Jalisco', 'The historic birthplace of Mexicos most iconic spirit. Nestled at the foot of the Tequila Volcano and surrounded by an ocean of blue agave fields, the town combines deep colonial heritage with a lively, modern culture
-', 2002,1530);
+('Nayarit', 'A west-central Mexican state with a history spanning from early Mesoamerican civilizations through Spanish colonial rule and modern statehood
+', 1235456, 'Subhumid', 9, 'Tepic');
